@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🧑🏻‍💻 Hacktoberfest 2025 | Open Source Celebration</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #f6d365, #fda085);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: #333;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: #fff;
+      background: #333;
+      padding: 8px 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      background: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #333;
+      color: #fff;
+    }
+
+    .emoji {
+      font-size: 2rem;
+      margin-top: 15px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🧑🏻‍💻 Hacktoberfest 2025</h1>
+  <h2>Contribute • Learn • Celebrate 🎉</h2>
+  <p>Welcome to the open-source world! Each pull request you make is a small step toward something big.  
+     Hacktoberfest is all about collaboration, creativity, and growth. 🌱</p>
+
+  <button onclick="showQuote()">Get Inspired 💡</button>
+  <div class="emoji" id="emoji">🚀</div>
+
+  <script>
+    const quotes = [
+      "Code. Commit. Contribute. Repeat! 💻",
+      "Open Source is not just code — it's community ❤️",
+      "Your small step can inspire someone’s big dream 🌟",
+      "Celebrate your progress, not perfection 🪄",
+      "Hacktoberfest 2025 — Let’s make it count! 🔥"
+    ];
+
+    const emojis = ["🚀", "💻", "🌸", "✨", "🌱", "🎯", "🔥"];
+
+    function showQuote() {
+      const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+      const randomEmoji = emojis[Math.floor(Math.random() * emojis.length)];
+      alert(randomQuote);
+      document.getElementById('emoji').textContent = randomEmoji;
+    }
+  </script>
+</body>
+</html>
